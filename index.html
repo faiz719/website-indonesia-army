@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <meta
+        name="description"
+        content="Portal informasi Indonesia Army."
+    >
+
+    <title>INDONESIA ARMY</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+</head>
+
+
+<body>
+
+<!-- =========================
+     PREMIUM LOADER
+========================== -->
+
+<div class="loader" id="loader">
+
+    <div class="loader-corner tl"></div>
+    <div class="loader-corner tr"></div>
+    <div class="loader-corner bl"></div>
+    <div class="loader-corner br"></div>
+
+
+    <div class="loader-ring"></div>
+
+
+    <img
+        src="assets/images/logo.png"
+        alt="Indonesia Army"
+    >
+
+
+    <span>
+        INDONESIA ARMY
+    </span>
+
+
+    <div class="loader-status">
+        INITIALIZING SYSTEM
+    </div>
+
+
+    <div class="loader-progress">
+
+        <div class="loader-progress-track">
+
+            <div
+                class="loader-progress-bar"
+                id="loaderProgress"
+            ></div>
+
+        </div>
+
+
+        <div class="loader-percent">
+
+            <b id="loaderPercent">
+                0%
+            </b>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+    <header id="navbar">
+
+        <a
+            class="brand"
+            href="#home"
+        >
+            <img
+                src="assets/images/logo.png"
+                alt="Indonesia Army"
+            >
+
+            <span>
+                <b>INDONESIA</b>
+                <small>ARMY</small>
+            </span>
+        </a>
+
+
+        <nav id="nav">
+
+            <a href="#home">
+                Beranda
+            </a>
+
+            <a href="#organisasi">
+                Organisasi
+            </a>
+
+            <a href="#unit">
+                Unit
+            </a>
+
+            <a href="#galeri">
+                Galeri
+            </a>
+
+            <a href="#tentang">
+                Tentang
+            </a>
+
+        </nav>
+
+
+        <button
+            class="hamb"
+            id="hamb"
+            aria-label="Buka menu"
+        >
+            ☰
+        </button>
+
+    </header>
+
+
+
+    <main>
+
+        <!-- =========================
+             HERO
+        ========================== -->
+        <section
+            class="hero"
+            id="home"
+        >
+
+            <!-- Hero Background -->
+            <div class="hero-background">
+
+                <img
+                    src="assets/images/hero.jpg"
+                    alt="Dokumentasi Indonesia Army"
+                >
+
+                <div class="hero-overlay"></div>
+
+            </div>
+
+
+            <!-- Hero Content -->
+            <div class="hero-content wrap">
+
+                <div class="reveal">
+
+                    <label>
+                        INDONESIA ARMY
+                    </label>
+
+
+                    <h1>
+                        MENGENAL-
+                        <span>KOMUNITAS-</span>
+                        <br>
+                        MEMAHAMI PERANNYA.
+                    </h1>
+
+
+                    <p>
+                        yang menyajikan
+                        berbagai divisi, satuan, dan subdivisi
+                        secara terstruktur.
+                    </p>
+
+
+                    <div class="actions">
+
+                        <a
+                            class="btn primary"
+                            href="#organisasi"
+                        >
+                            LIHAT INFORMASI
+                        </a>
+
+
+                        <a
+                            class="btn hero-secondary"
+                            href="#tentang"
+                        >
+                            MENGENAL KOMUNITAS
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Hero Bottom -->
+            <div class="hero-bottom">
+              
+                <span>
+                    SCROLL ↓
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             ORGANISASI
+        ========================== -->
+        <section
+            class="wrap section"
+            id="organisasi"
+        >
+
+            <div class="head reveal">
+
+                <label>
+                    01 / ORGANISASI
+                </label>
+
+
+                <h2>
+                    Dua divisi utama,<br>
+                    <em>banyak bagian yang terhubung.</em>
+                </h2>
+
+            </div>
+
+
+            <div
+                class="division-grid"
+                id="divisionGrid"
+            ></div>
+
+        </section>
+
+
+
+        <!-- =========================
+             UNIT & SUBDIVISI
+        ========================== -->
+        <section
+            class="wrap section"
+            id="unit"
+        >
+
+            <div class="head reveal">
+
+                <label>
+                    02 / UNIT & SUBDIVISI
+                </label>
+
+
+                <h2>
+                    Pilih unit yang ingin<br>
+                    <em>kamu kenali lebih jauh.</em>
+                </h2>
+
+            </div>
+
+
+            <div
+                class="filters"
+                id="filters"
+            ></div>
+
+
+            <div
+                class="unit-grid"
+                id="unitGrid"
+            ></div>
+
+        </section>
+
+
+
+        <!-- =========================
+             GALERI
+        ========================== -->
+        <section
+            class="wrap section"
+            id="galeri"
+        >
+
+            <div class="head reveal">
+
+                <label>
+                    03 / GALERI
+                </label>
+
+
+            <div
+                class="gallery-grid"
+                id="galleryGrid"
+            ></div>
+
+        </section>
+
+
+
+        <!-- =========================
+             TENTANG
+        ========================== -->
+        <section
+            class="wrap section"
+            id="tentang"
+        >
+
+            <div class="about reveal">
+
+                <div>
+
+                    <label>
+                        04 / TENTANG KOMUNITAS
+                    </label>
+
+
+                    <h2>
+                        Mengenal komunitas ida<br>
+                    </h2>
+
+                </div>
+
+
+                <p>
+                    |IDA| Indonesian Army" merupakan komunitas roleplay di roblox yang dibentuk pada tanggal 7 November 2023 dan mengangkat tema militer dari Negara Kesatuan Republik Indonesia yaitu TNI - Angkatan Darat. 
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer class="wrap">
+
+        <div>
+
+            <a
+                class="brand"
+                href="#home"
+            >
+
+                <img
+                    src="assets/images/logo.png"
+                    alt="Indonesia Army"
+                >
+
+                <span>
+                    <b>INDONESIA</b>
+                    <small>ARMY</small>
+                </span>
+
+            </a>
+
+
+        <small>
+            © 2026 INDONESIA ARMY
+        </small>
+
+    </footer>
+
+
+
+    <!-- =========================
+         DETAIL MODAL
+    ========================== -->
+    <div
+        class="modal"
+        id="modal"
+    >
+
+        <div
+            class="backdrop"
+            id="backdrop"
+        ></div>
+
+
+        <article class="detail">
+
+            <button
+                class="close"
+                id="close"
+                aria-label="Tutup"
+            >
+                ×
+            </button>
+
+
+            <!-- Detail Hero -->
+            <div class="detail-hero">
+
+                <div id="heroImage"></div>
+
+                <div class="shade"></div>
+
+
+                <div class="title">
+
+                    <label id="parent"></label>
+
+                    <h2 id="title"></h2>
+
+                    <p id="subtitle"></p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Detail Body -->
+            <div class="detail-body">
+
+                <div class="detail-main">
+
+                    <!-- Profil -->
+                    <section>
+
+                        <label>
+                            PROFIL
+                        </label>
+
+                        <p id="description"></p>
+
+                    </section>
+
+
+                    <!-- Tugas -->
+                    <section>
+
+                        <label>
+                            TUGAS & PERAN
+                        </label>
+
+                        <ul id="roles"></ul>
+
+                    </section>
+
+
+                    <!-- Struktur -->
+                    <section>
+
+                        <label>
+                            STRUKTUR JABATAN
+                        </label>
+
+                        <div
+                            class="chart"
+                            id="chart"
+                        ></div>
+
+                    </section>
+
+
+                    <!-- Galeri Detail -->
+                    <section>
+
+                        <label>
+                            GALERI UNIT
+                        </label>
+
+                        <div
+                            class="detail-gallery"
+                            id="detailGallery"
+                        ></div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- Sidebar -->
+                <aside>
+
+                    <div>
+
+                        <small>
+                            INDUK
+                        </small>
+
+                        <b id="sideParent"></b>
+
+                    </div>
+
+
+                    <div>
+
+                        <small>
+                            KATEGORI
+                        </small>
+
+                        <b id="category"></b>
+
+                    </div>
+
+
+                    <div>
+
+                        <small>
+                            DOKUMENTASI
+                        </small>
+
+                        <b id="count"></b>
+
+                    </div>
+
+
+                    <a
+                        href="#unit"
+                        id="back"
+                    >
+                        ← Kembali ke unit
+                    </a>
+
+                </aside>
+
+            </div>
+
+        </article>
+
+    </div>
+
+
+
+    <!-- =========================
+         LIGHTBOX
+    ========================== -->
+    <div
+        class="lightbox"
+        id="lightbox"
+    >
+
+        <button
+            id="lbClose"
+            aria-label="Tutup gambar"
+        >
+            ×
+        </button>
+
+
+        <img
+            id="lbImage"
+            alt="Dokumentasi unit"
+        >
+
+
+        <p id="lbText"></p>
+
+    </div>
+
+
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
